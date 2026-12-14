@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 下载的模型 / 测试产物
+_test/
+models/
+*.zip
+*.pmx
+*.fbx
+*.png
+*.jpg
+*.bmp
+
+# Token / 凭证
+.env
+token
+*.token
+cookies*.json
+
+# OS / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
